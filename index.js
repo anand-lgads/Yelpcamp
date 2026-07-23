@@ -18,11 +18,11 @@ var commentRoutes = require("./routes/comments"),
 	indexRoutes = require("./routes/index");
 
 var port = process.env.PORT || 3000;
-var databaseUrl = process.env.databaseUrl || "mongodb://localhost:27017/yelp_camp";
+var databaseUrl = process.env.databaseUrl || "mongodb://localhost:27017/yelp-camp";
 
-//seedDB; // seed the database
+seedDB(); // seed the database
 mongoose.connect(databaseUrl, { useNewUrlParser: true, useUnifiedTopology: true, useCreateIndex: true });
-//mongoose.set('useUnifiedTopology', true);
+mongoose.set('useUnifiedTopology', true);
 
 app.use(bodyParser.urlencoded({extended:true}));
 app.use(express.static("express"));
