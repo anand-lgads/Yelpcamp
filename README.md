@@ -6,6 +6,26 @@ This is a camping ground website which lists the different campgrounds all over 
 With yelpcamp, one can create and view data related to campgrounds.
 The app has authentication feature, one can create/edit campgrounds he/she added, add/edit comments etc.
 
+## 📸 Application Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/yelp1.jpg)
+
+---
+
+### All Campgrounds
+
+![Load Planner](screenshots/yelp2.jpg)
+
+---
+
+### Campground
+
+![Optimization Result](screenshots/yelp3.jpg)
+
+---
+
 ## Steps to Run
 
 ### Prerequisites
@@ -34,9 +54,6 @@ http://localhost:3000
 ```
 
 The application will automatically connect to MongoDB and start the server.
-
-Run the following command in the project directory:
-- [docker compose up --build] - Make sure the docker client is running on your PC - Visit localhost:3000 to check out the simple website
 
 <h2>Built With</h2>
 
